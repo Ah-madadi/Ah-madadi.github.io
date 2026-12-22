@@ -135,11 +135,26 @@ C.projects.items.forEach(p => {
         </div>\n`;
 });
 
+// ── Education ──
+let educationHTML = '';
+C.education.items.forEach(e => {
+  educationHTML += `        <div class="edu-card">
+          <div class="edu-icon">${escape(e.icon)}</div>
+          <div>
+            <h3>${escape(e.school)}</h3>
+            <div class="edu-sub">${escape(e.degree)}</div>
+            <div class="edu-date">${escape(e.date)}</div>
+          </div>
+        </div>\n`;
+});
+
 // ── Inject into index.html ──
 replaceBetween('<!-- START FILTERS -->', '<!-- END FILTERS -->', filterHTML);
 replaceBetween('<!-- START PROJECTS -->', '<!-- END PROJECTS -->', projectsHTML);
 replaceDivContent('skills-grid', skillsHTML);
 replaceDivContent('contact-grid', contactHTML);
+replaceDivContent('edu-list', educationHTML);
+index = index.replace(/(<a id="nav-cta"[^>]*href=")[^"]*(")/, (m, a, b) => a + escape(C.nav.ctaLink) + b);
 
 // ── Replace render() function (client-side hydration) ──
 const newRenderFunction = `    function render() {
@@ -174,7 +189,8 @@ const newRenderFunction = `    function render() {
 const renderStartIdx = index.indexOf('function render() {');
 const renderEndIdx = index.indexOf('render();', renderStartIdx);
 if (renderStartIdx !== -1 && renderEndIdx !== -1) {
-  index = index.substring(0, renderStartIdx) + newRenderFunction + '\n\n    ' + index.substring(renderEndIdx);
+  const prefix = index.substring(0, renderStartIdx).replace(/[ \t]+$/, '');
+  index = prefix + newRenderFunction + '\n\n    ' + index.substring(renderEndIdx);
 }
 
 fs.writeFileSync('index.html', index, 'utf8');

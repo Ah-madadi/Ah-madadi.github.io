@@ -162,7 +162,7 @@
     <div class="container">
       <span class="nav-logo" id="nav-logo">Ah.madadi</span>
       <div class="nav-links" id="nav-links"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
-      <a id="nav-cta" class="nav-cta" href="mailto:ah.madadi@ut.ac.ir">Get in touch</a>
+      <a id="nav-cta" class="nav-cta" href="mailto:ah.madadi@zohomail.com">Get in touch</a>
     </div>
   </nav>
 
@@ -282,7 +282,7 @@
             <span class="project-status status-done">Completed</span>
           </div>
           <p>Designed and verified RV32I-class RISC-V processor architectures in Verilog: single-cycle, multi-cycle, and 5-stage pipelined datapaths. Implemented ALU, register file, immediate generation, branch control, instruction/data memories, forwarding, hazard detection, and flush/control gating. Validated with custom assembly workloads including signed 32-bit array sorting.</p>
-          <div class="project-tech"><span>Verilog</span><span>ModelSim</span><span>Quartus</span></div>
+          <div class="project-tech"><span>Verilog</span><span>ModelSim</span><span>Quartus Prime</span></div>
           
         </div>
         <div class="project-card project-featured" data-category="Power &amp; Machines">
@@ -508,8 +508,8 @@
           <div class="edu-icon">🎓</div>
           <div>
             <h3>University of Tehran</h3>
-            <div class="edu-sub">B.Sc. in Electrical Engineering — Power Engineering</div>
-            <div class="edu-date">2021 — 2026 (Expected)</div>
+            <div class="edu-sub">B.Sc. in Electrical Engineering — Power Systems</div>
+            <div class="edu-date">2021 — Present</div>
           </div>
         </div>
       </div>
@@ -524,11 +524,11 @@
       <h2 class="section-title" id="contact-title">Let&#x27;s talk</h2>
       <p class="section-desc" id="contact-desc">Open to internships, research collaborations, and engineering roles in power systems, digital hardware, simulation, and embedded/automation workflows.</p>
       <div class="contact-grid" id="contact-grid">
-        <a href="mailto:ah.madadi@ut.ac.ir" class="contact-card">
+        <a href="mailto:ah.madadi@zohomail.com" class="contact-card">
           <div class="contact-icon"><svg viewBox="0 0 20 20" width="20" height="20" fill="currentColor"><path d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"/><path d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"/></svg></div>
           <div>
             <div class="contact-label">email</div>
-            <div class="contact-value">ah.madadi@ut.ac.ir</div>
+            <div class="contact-value">ah.madadi@zohomail.com</div>
           </div>
         </a>
         <a href="https://github.com/Ah-madadi" class="contact-card" target="_blank">
@@ -580,7 +580,7 @@
       linkedin: `<svg viewBox="0 0 20 20"><path d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.207v4.248H8.014v-8.59h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.711zM5.005 6.575a1.548 1.548 0 11-.003-3.096 1.548 1.548 0 01.003 3.096zm1.336 9.763H3.67V7.775h2.671v8.563zM17.668 1H2.328C1.595 1 1 1.581 1 2.298v15.403C1 18.418 1.595 19 2.328 19h15.34c.734 0 1.332-.582 1.332-1.299V2.298C19 1.581 18.402 1 17.668 1z"/></svg>`,
     };
 
-                                                                                                                                        function render() {
+    function render() {
       const C = CONFIG;
       document.getElementById('nav-logo').textContent = C.nav.logo;
       document.getElementById('nav-links').innerHTML = C.nav.links.map(l => `<a href="${l.href}">${l.label}</a>`).join('');

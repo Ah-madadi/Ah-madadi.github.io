@@ -2,7 +2,7 @@ const CONFIG = {
   "nav": {
     "logo": "Ah.madadi",
     "cta": "Get in touch",
-    "ctaLink": "mailto:ah.madadi@ut.ac.ir",
+    "ctaLink": "mailto:ah.madadi@zohomail.com",
     "links": [
       {
         "label": "Skills",
@@ -162,7 +162,7 @@ const CONFIG = {
         "tech": [
           "Verilog",
           "ModelSim",
-          "Quartus"
+          "Quartus Prime"
         ],
         "link": null,
         "status": "done"
@@ -231,6 +231,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "MIPS Single-Cycle, Pipeline & Multi-Cycle Processors",
         "desc": "Designed three MIPS processor architectures in Verilog: single-cycle (ALU, register file, control unit, data memory), 5-stage pipeline with forwarding and hazard units, and multi-cycle implementation. Validated with array sorting and arithmetic test programs.",
         "tech": [
@@ -243,6 +244,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "FPGA Digital Design — Radix-4 Multiplier & Accelerators",
         "desc": "Implemented Radix-4 multiplier on FPGA with datapath/controller partitioning. Built Exponential Engine as SoC accelerator with wrapper controller in SystemVerilog. Includes clock generation, frequency dividers, Baud rate generator for UART, and T flip-flop based sequential systems.",
         "tech": [
@@ -256,6 +258,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Rat-in-Maze Hardware Solver & Linear Regression Accelerator",
         "desc": "Designed hardware to solve 16×16 mazes using maze memory and solver modules. Built a linear regression hardware accelerator with data loader, coefficient calculator, and error checker using datapath/controller architecture. Implemented Booth multiplier for arithmetic operations.",
         "tech": [
@@ -267,6 +270,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Electronics Projects — Oscillators, Amplifiers & Multi-Stage Design",
         "desc": "Built multi-waveform oscillators (square via Op-Amp → triangular integrator → half-wave triangle). Designed 3-stage transistor amplifier (CC + CE + CB) with PSPICE simulation and theoretical comparison. Performed differential amplifier analysis with CMRR, AC sweep, and Early voltage effects.",
         "tech": [
@@ -280,6 +284,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Circuit Labs — Oscilloscope, AC/DC Analysis & Frequency Response",
         "desc": "9 lab sessions covering oscilloscope fundamentals, digital multimeter use, resistive circuits (KVL/KCL), nonlinear circuits (diodes/transistors), Op-Amp circuits, first/second-order transient response, and frequency response with resonance and impedance matching.",
         "tech": [
@@ -294,6 +299,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Linear Control Systems — Lab & Dynamic Response",
         "desc": "Completed 6 control systems lab experiments in MATLAB/Simulink. Analyzed stability from pole locations, first/second-order transient responses, feedback behavior, root-locus and Bode-based interpretation, and compensator design for system optimization.",
         "tech": [
@@ -307,6 +313,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Signals & Systems — Laplace, Fourier & Convolution",
         "desc": "Implemented 7 computational assignments covering Laplace transforms, Fourier analysis, system response, convolution, and impulse response. Built custom implementations replacing built-in functions to demonstrate algorithmic understanding.",
         "tech": [
@@ -320,6 +327,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Engineering Statistics & Probability",
         "desc": "Completed 5 projects: Bayes classifier (NumPy), distribution simulation, Bayesian estimation with correlation, Central Limit Theorem proof via moment-generating functions, and MLE parameter estimation. Topics include birthday paradox, coin games, and dataset analysis.",
         "tech": [
@@ -334,6 +342,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "C Programming — Dual Snake Game & University Reservation System",
         "desc": "Developed a competitive two-player Snake game with 2D arrays, pointers, and random functions. Built a university cafeteria reservation system evolving from dynamic arrays to linked lists. 8 lab sessions covering arrays, pointers, file I/O, and dynamic memory.",
         "tech": [
@@ -345,6 +354,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Electromagnetics — DC Motor Physical Modeling",
         "desc": "Modeled a single-loop DC motor from first principles: magnetic field, magnetic force, Faraday's law, and induced EMF. Implemented in MATLAB with 3-person team, combining analytical derivation with numerical simulation.",
         "tech": [
@@ -356,6 +366,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "Overvoltage Detection & Three-Phase Unbalance",
         "desc": "Designed an overvoltage detection circuit for AC networks and a three-phase unbalance detector (conductor break) in Multisim. Two-part project combining protection relay concepts with power quality analysis.",
         "tech": [
@@ -368,6 +379,7 @@ const CONFIG = {
         "status": "done"
       },
       {
+        "featured": false,
         "title": "PCB Design & General Workshop",
         "desc": "11-week workshop covering resistor/capacitor fundamentals, oscilloscope and multimeter usage, and PCB design principles. Hands-on experience with Arduino-based prototyping and circuit construction.",
         "tech": [
@@ -390,8 +402,8 @@ const CONFIG = {
       {
         "icon": "🎓",
         "school": "University of Tehran",
-        "degree": "B.Sc. in Electrical Engineering — Power Engineering",
-        "date": "2021 — 2026 (Expected)"
+        "degree": "B.Sc. in Electrical Engineering — Power Systems",
+        "date": "2021 — Present"
       }
     ]
   },
@@ -402,8 +414,8 @@ const CONFIG = {
     "links": [
       {
         "type": "email",
-        "value": "ah.madadi@ut.ac.ir",
-        "href": "mailto:ah.madadi@ut.ac.ir"
+        "value": "ah.madadi@zohomail.com",
+        "href": "mailto:ah.madadi@zohomail.com"
       },
       {
         "type": "github",
