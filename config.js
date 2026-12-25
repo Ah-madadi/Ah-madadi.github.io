@@ -120,13 +120,13 @@ const CONFIG = {
       {
         "featured": true,
         "title": "Power System Analysis — IEEE 39-Bus",
-        "desc": "Load flow and short-circuit studies on the IEEE 39-Bus test network using DIgSILENT PowerFactory. Performed maximum loadability analysis, generator outage scenarios, voltage profiling, and N-1 contingency assessment. Compared Newton-Raphson and Fast Decoupled algorithms in MATLAB for convergence accuracy on large networks.",
+        "desc": "Load flow, short-circuit, and transient stability studies on the IEEE 39-Bus benchmark network in DIgSILENT PowerFactory. Evaluated maximum loadability, generator outage contingencies (G9), bus voltage profiles, and subtransient/transient fault currents for circuit-breaker sizing. Determined critical clearing times (CCT) under 300 ms three-phase faults with sensitivity analysis across generator inertia, input power, and time constants.",
         "tech": [
           "DIgSILENT PowerFactory",
-          "MATLAB",
           "IEEE 39-Bus",
           "Load Flow",
-          "Short Circuit"
+          "Short Circuit",
+          "Transient Stability"
         ],
         "link": null,
         "status": "done"
@@ -134,8 +134,9 @@ const CONFIG = {
       {
         "featured": true,
         "title": "Power System Analysis — 400kV/230kV Transmission Network",
-        "desc": "Analyzed 400kV and 230kV transmission line parameters on tower configurations, performed load-flow studies, and assessed N-1 contingency criteria for grid reliability. Implemented Newton-Raphson, Fast Decoupled, and Gauss-Seidel algorithms in MATLAB Live Scripts for large-network convergence.",
+        "desc": "Modeled a 13-bus 400kV/230kV transmission network in PowerWorld Simulator and MATLAB, deriving distributed line parameters on Iranian 400kV (Martin triple-bundle) and 230kV (Cardinal twin-bundle) towers. Performed regional reactive/active power balancing, [0.95, 1.05] p.u. voltage regulation, and N-1 contingency blackout mitigation, alongside Newton-Raphson, Fast Decoupled, and Gauss-Seidel load-flow solvers in MATLAB Live Scripts.",
         "tech": [
+          "PowerWorld Simulator",
           "MATLAB",
           "Live Scripts",
           "Transmission Line"
@@ -150,7 +151,7 @@ const CONFIG = {
         "tech": [
           "Ansys Maxwell",
           "RMxprt",
-          "7.5kW"
+          "Electromagnetic Design"
         ],
         "link": null,
         "status": "done"
@@ -158,7 +159,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "Pipelined, Multi-Cycle & Single-Cycle RISC-V Processor Design",
-        "desc": "Designed and verified RV32I-class RISC-V processor architectures in Verilog: single-cycle, multi-cycle, and 5-stage pipelined datapaths. Implemented ALU, register file, immediate generation, branch control, instruction/data memories, forwarding, hazard detection, and flush/control gating. Validated with custom assembly workloads including signed 32-bit array sorting.",
+        "desc": "Designed and verified RV32I-class RISC-V processor architectures in Verilog: single-cycle, multi-cycle, and 5-stage pipelined datapaths. Implemented ALU, register file, immediate generation, branch control, instruction/data memories, forwarding, hazard detection, and flush/control gating. Validated with a custom Python assembler and RV32I assembly workloads including signed 32-bit array sorting.",
         "tech": [
           "Verilog",
           "ModelSim",
@@ -183,7 +184,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "Motor Speed Control & DC Motor Design",
-        "desc": "Implemented motor speed control strategies for DC shunt and induction motors using Simulink/Simscape with FOC. Designed and optimized a DC motor in Simcenter SPEED including geometric and electromagnetic parameter calculation. Compared dynamic responses between classical and modern control approaches.",
+        "desc": "Implemented speed control drives for DC shunt and three-phase induction motors in MATLAB/Simulink and Simscape, including constant V/f control via a three-leg IGBT SVPWM inverter. Designed and optimized a DC motor in Simcenter SPEED covering geometric and electromagnetic parameter characterization.",
         "tech": [
           "Simulink",
           "Simscape",
@@ -233,7 +234,7 @@ const CONFIG = {
       {
         "featured": false,
         "title": "MIPS Single-Cycle, Pipeline & Multi-Cycle Processors",
-        "desc": "Designed three MIPS processor architectures in Verilog: single-cycle (ALU, register file, control unit, data memory), 5-stage pipeline with forwarding and hazard units, and multi-cycle implementation. Validated with array sorting and arithmetic test programs.",
+        "desc": "Designed three MIPS processor architectures in Verilog: single-cycle (ALU, register file, control unit, data memory), 5-stage pipeline with forwarding and hazard units, and multi-cycle implementation. Validated using a custom C++ assembler with array max-finding and arithmetic test programs.",
         "tech": [
           "Verilog",
           "ModelSim",
