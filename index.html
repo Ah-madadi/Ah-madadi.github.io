@@ -214,20 +214,20 @@
         <div class="skill-card">
           <div class="skill-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12A10 10 0 0 0 12 2v10z"></path><path d="M2 12A10 10 0 0 0 12 22v-10z"></path><path d="M12 2a10 10 0 0 1 10 10h-10z"></path><path d="M12 22a10 10 0 0 1-10-10h10z"></path></svg></div>
           <h3>Control Systems &amp; Automation</h3>
-          <p>Motor control, linear dynamic systems, industrial process control, and PLC programming.</p>
-          <div class="skill-tags"><span class="skill-tag">MATLAB/Simulink</span><span class="skill-tag">Simscape</span><span class="skill-tag">Siemens PLC</span></div>
+          <p>Motor speed drives, linear dynamic systems, feedback compensation, and nonlinear process control.</p>
+          <div class="skill-tags"><span class="skill-tag">MATLAB/Simulink</span><span class="skill-tag">Simscape</span></div>
         </div>
         <div class="skill-card">
           <div class="skill-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h3l2-4 3 8 3-8 3 8 2-4h4"></path></svg></div>
           <h3>Circuits &amp; Electronics</h3>
           <p>Analog/digital circuit simulation, transient analysis, high-voltage insulation, and PCB design.</p>
-          <div class="skill-tags"><span class="skill-tag">LTspice</span><span class="skill-tag">PSpice</span><span class="skill-tag">Multisim</span><span class="skill-tag">OrCAD Capture</span><span class="skill-tag">Altium Designer</span></div>
+          <div class="skill-tags"><span class="skill-tag">LTspice</span><span class="skill-tag">PSpice</span><span class="skill-tag">Multisim</span><span class="skill-tag">OrCAD Capture</span><span class="skill-tag">PCB Design</span></div>
         </div>
         <div class="skill-card">
           <div class="skill-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg></div>
           <h3>Computational Engineering</h3>
           <p>Algorithmic simulation, data processing, numerical methods, and embedded software development.</p>
-          <div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">C/C++</span><span class="skill-tag">MATLAB Live Scripts</span><span class="skill-tag">NumPy</span><span class="skill-tag">AutoCAD</span></div>
+          <div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">C/C++</span><span class="skill-tag">PySide6 (Qt6)</span><span class="skill-tag">MATLAB Live Scripts</span><span class="skill-tag">NumPy</span></div>
         </div>
       </div>
     </div>
@@ -242,7 +242,7 @@
       <p class="section-desc" id="projects-desc">Complete portfolio of engineering projects — from power grid analysis and electrical machine design to digital processor architecture and control systems.</p>
       <div id="projects-filter-container">
       <!-- START FILTERS -->
-        <div class="filter-group" role="group" aria-label="Filter projects by discipline"><button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All <span class="filter-count">21</span></button><button type="button" class="filter-btn" data-filter="Power &amp; Machines" aria-pressed="false">Power &amp; Machines <span class="filter-count">8</span></button><button type="button" class="filter-btn" data-filter="Digital / RTL" aria-pressed="false">Digital / RTL <span class="filter-count">5</span></button><button type="button" class="filter-btn" data-filter="Control &amp; Circuits" aria-pressed="false">Control &amp; Circuits <span class="filter-count">5</span></button><button type="button" class="filter-btn" data-filter="Software &amp; Data" aria-pressed="false">Software &amp; Data <span class="filter-count">3</span></button></div>
+        <div class="filter-group" role="group" aria-label="Filter projects by discipline"><button type="button" class="filter-btn active" data-filter="All" aria-pressed="true">All <span class="filter-count">22</span></button><button type="button" class="filter-btn" data-filter="Power &amp; Machines" aria-pressed="false">Power &amp; Machines <span class="filter-count">8</span></button><button type="button" class="filter-btn" data-filter="Digital / RTL" aria-pressed="false">Digital / RTL <span class="filter-count">5</span></button><button type="button" class="filter-btn" data-filter="Control &amp; Circuits" aria-pressed="false">Control &amp; Circuits <span class="filter-count">5</span></button><button type="button" class="filter-btn" data-filter="Software &amp; Data" aria-pressed="false">Software &amp; Data <span class="filter-count">4</span></button></div>
       <!-- END FILTERS -->
     </div>
       <div id="projects-list">
@@ -351,9 +351,21 @@
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1600km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.</p>
+          <p>Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1500km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.</p>
           <div class="project-tech"><span>COMSOL</span><span>FDM</span><span>Monte Carlo</span><span>LTspice</span></div>
           
+        </div>
+        <div class="project-card project-featured" data-category="Software &amp; Data">
+          <div class="project-header">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <h3>TunnelScout — Automated VPN Route &amp; Throughput Benchmarker</h3>
+              <span class="project-badge">Featured</span>
+            </div>
+            <span class="project-status status-done">Completed</span>
+          </div>
+          <p>Cross-platform Python/PySide6 (Qt6) desktop application automating Windscribe CLI server, protocol, and port benchmarking with real HTTPS throughput measurement, throughput-aware Smart Rank, anonymized Community ISP Advisory, and a 4-stage auto-failover watchdog. Shipped with multilingual EN/FA (RTL)/RU UI, SQLite persistence, automated pytest unit/offscreen-Qt CI, and prebuilt releases via winget and Homebrew.</p>
+          <div class="project-tech"><span>Python</span><span>PySide6 (Qt6)</span><span>SQLite</span><span>Docker</span><span>GitHub Actions CI</span></div>
+          <a href="https://github.com/Ah-madadi/TunnelScout" class="project-link" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
         </div>
         <div class="project-card" data-category="Digital / RTL">
           <div class="project-header">
@@ -518,8 +530,8 @@
           <div class="edu-icon" aria-hidden="true">🎓</div>
           <div>
             <h3>University of Tehran</h3>
-            <div class="edu-sub">B.Sc. in Electrical Engineering — Power Systems</div>
-            <div class="edu-date">2021 — Present</div>
+            <div class="edu-sub">B.Sc. in Electrical Engineering — Power Engineering</div>
+            <div class="edu-date">2021 — Sep 2027 (Expected)</div>
           </div>
         </div>
       </div>

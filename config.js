@@ -79,11 +79,10 @@ const CONFIG = {
       {
         "icon": "control",
         "title": "Control Systems & Automation",
-        "desc": "Motor control, linear dynamic systems, industrial process control, and PLC programming.",
+        "desc": "Motor speed drives, linear dynamic systems, feedback compensation, and nonlinear process control.",
         "tags": [
           "MATLAB/Simulink",
-          "Simscape",
-          "Siemens PLC"
+          "Simscape"
         ]
       },
       {
@@ -95,7 +94,7 @@ const CONFIG = {
           "PSpice",
           "Multisim",
           "OrCAD Capture",
-          "Altium Designer"
+          "PCB Design"
         ]
       },
       {
@@ -105,9 +104,9 @@ const CONFIG = {
         "tags": [
           "Python",
           "C/C++",
+          "PySide6 (Qt6)",
           "MATLAB Live Scripts",
-          "NumPy",
-          "AutoCAD"
+          "NumPy"
         ]
       }
     ]
@@ -221,7 +220,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "High-Voltage Insulation & Electric Field Simulation",
-        "desc": "Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1600km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.",
+        "desc": "Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1500km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.",
         "tech": [
           "COMSOL",
           "FDM",
@@ -229,6 +228,23 @@ const CONFIG = {
           "LTspice"
         ],
         "link": null,
+        "status": "done"
+      },
+      {
+        "featured": true,
+        "title": "TunnelScout — Automated VPN Route & Throughput Benchmarker",
+        "desc": "Cross-platform Python/PySide6 (Qt6) desktop application automating Windscribe CLI server, protocol, and port benchmarking with real HTTPS throughput measurement, throughput-aware Smart Rank, anonymized Community ISP Advisory, and a 4-stage auto-failover watchdog. Shipped with multilingual EN/FA (RTL)/RU UI, SQLite persistence, automated pytest unit/offscreen-Qt CI, and prebuilt releases via winget and Homebrew.",
+        "tech": [
+          "Python",
+          "PySide6 (Qt6)",
+          "SQLite",
+          "Docker",
+          "GitHub Actions CI"
+        ],
+        "link": {
+          "url": "https://github.com/Ah-madadi/TunnelScout",
+          "label": "GitHub Repository"
+        },
         "status": "done"
       },
       {
@@ -403,8 +419,8 @@ const CONFIG = {
       {
         "icon": "🎓",
         "school": "University of Tehran",
-        "degree": "B.Sc. in Electrical Engineering — Power Systems",
-        "date": "2021 — Present"
+        "degree": "B.Sc. in Electrical Engineering — Power Engineering",
+        "date": "2021 — Sep 2027 (Expected)"
       }
     ]
   },

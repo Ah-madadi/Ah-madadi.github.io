@@ -60,8 +60,8 @@ function getCat(tags) {
   const priority = [
     ['Digital / RTL',      ['verilog','quartus','modelsim','risc-v','fpga','mips','booth','systemverilog']],
     ['Power & Machines',   ['digsilent','powerworld','ansys','maxwell','comsol','rmxprt','simcenter','live scripts','electromagnetics','faraday','400kv','ferrite','litz','high voltage','transmission line','ieee 39','overvoltage','three-phase systems','power quality']],
-    ['Control & Circuits', ['simulink','simscape','cstr','ltspice','pspice','multisim','oscilloscope','root locus','bode','feedback','altium','orcad','arduino','pcb design','prototyping','lab equipment']],
-    ['Software & Data',    ['python','numpy','c++','data structures','linked lists','laplace','fourier','convolution','statistical','bayesian','signal processing','autocad','latex','git']]
+    ['Control & Circuits', ['simulink','simscape','cstr','ltspice','pspice','multisim','oscilloscope','root locus','bode','feedback','orcad','arduino','pcb design','prototyping','lab equipment']],
+    ['Software & Data',    ['python','pyside6','qt6','sqlite','docker','github actions','numpy','c++','data structures','linked lists','laplace','fourier','convolution','statistical','bayesian','signal processing','latex','git']]
   ];
   for (const [cat, keywords] of priority) {
     for (const t of tagsLower) {
