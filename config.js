@@ -25,7 +25,7 @@ const CONFIG = {
   "hero": {
     "badge": "Electrical Engineering · Power",
     "name": "Amir Hossein Madadi",
-    "tagline": "Electrical Engineering student at the University of Tehran. I design and simulate power grids, electrical machines, RISC-V microprocessors, and control architectures — from transistor-level hardware to grid-scale systems.",
+    "tagline": "Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.",
     "buttons": [
       {
         "label": "View Projects",
@@ -52,17 +52,6 @@ const CONFIG = {
           "DIgSILENT PowerFactory",
           "PowerWorld",
           "MATLAB/Simulink"
-        ]
-      },
-      {
-        "icon": "digital",
-        "title": "Digital Logic & Processor Design",
-        "desc": "RTL architecture, pipelined RISC-V/MIPS processors, sequential systems, and FPGA synthesis.",
-        "tags": [
-          "Verilog",
-          "Quartus Prime",
-          "ModelSim",
-          "RISC-V"
         ]
       },
       {
@@ -98,6 +87,17 @@ const CONFIG = {
         ]
       },
       {
+        "icon": "digital",
+        "title": "Digital Logic & Processor Design",
+        "desc": "RTL architecture, pipelined RISC-V/MIPS processors, sequential systems, and FPGA synthesis.",
+        "tags": [
+          "Verilog",
+          "Quartus Prime",
+          "ModelSim",
+          "RISC-V"
+        ]
+      },
+      {
         "icon": "software",
         "title": "Computational Engineering",
         "desc": "Algorithmic simulation, data processing, numerical methods, and embedded software development.",
@@ -114,7 +114,7 @@ const CONFIG = {
   "projects": {
     "label": "Work",
     "title": "All Projects",
-    "description": "Complete portfolio of engineering projects — from power grid analysis and electrical machine design to digital processor architecture and control systems.",
+    "description": "Complete portfolio of engineering projects — from power grid analysis, high-voltage insulation, and electrical machines to control systems, digital hardware, and open-source tools.",
     "items": [
       {
         "featured": true,
@@ -157,12 +157,13 @@ const CONFIG = {
       },
       {
         "featured": true,
-        "title": "Pipelined, Multi-Cycle & Single-Cycle RISC-V Processor Design",
-        "desc": "Designed and verified RV32I-class RISC-V processor architectures in Verilog: single-cycle, multi-cycle, and 5-stage pipelined datapaths. Implemented ALU, register file, immediate generation, branch control, instruction/data memories, forwarding, hazard detection, and flush/control gating. Validated with a custom Python assembler and RV32I assembly workloads including signed 32-bit array sorting.",
+        "title": "High-Voltage Insulation & Electric Field Simulation",
+        "desc": "Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1500km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.",
         "tech": [
-          "Verilog",
-          "ModelSim",
-          "Quartus Prime"
+          "COMSOL",
+          "FDM",
+          "Monte Carlo",
+          "LTspice"
         ],
         "link": null,
         "status": "done"
@@ -205,6 +206,18 @@ const CONFIG = {
       },
       {
         "featured": true,
+        "title": "Pipelined, Multi-Cycle & Single-Cycle RISC-V Processor Design",
+        "desc": "Designed and verified RV32I-class RISC-V processor architectures in Verilog: single-cycle, multi-cycle, and 5-stage pipelined datapaths. Implemented ALU, register file, immediate generation, branch control, instruction/data memories, forwarding, hazard detection, and flush/control gating. Validated with a custom Python assembler and RV32I assembly workloads including signed 32-bit array sorting.",
+        "tech": [
+          "Verilog",
+          "ModelSim",
+          "Quartus Prime"
+        ],
+        "link": null,
+        "status": "done"
+      },
+      {
+        "featured": true,
         "title": "FPGA Function Generator (DDS) — Digital Synthesis",
         "desc": "Built a Direct Digital Synthesis function generator on FPGA generating sine, square, triangular, sawtooth, half-wave, and full-wave rectified waveforms. Implemented DAC with PWM, frequency/amplitude selector, and ROM-based waveform lookup. Includes Ring Oscillator, LM555 Timer, and Schmitt Trigger Oscillator implementations in LTspice before FPGA realization.",
         "tech": [
@@ -212,19 +225,6 @@ const CONFIG = {
           "Quartus Prime",
           "FPGA",
           "PWM DAC",
-          "LTspice"
-        ],
-        "link": null,
-        "status": "done"
-      },
-      {
-        "featured": true,
-        "title": "High-Voltage Insulation & Electric Field Simulation",
-        "desc": "Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1500km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.",
-        "tech": [
-          "COMSOL",
-          "FDM",
-          "Monte Carlo",
           "LTspice"
         ],
         "link": null,
@@ -414,7 +414,7 @@ const CONFIG = {
   "education": {
     "label": "Background",
     "title": "Education",
-    "description": "Foundational and applied engineering background with hands-on expertise in power systems, electrical machines, and digital design.",
+    "description": "Foundational and applied engineering background focused on power engineering, electrical machines, high-voltage systems, and control — complemented by digital hardware and software.",
     "items": [
       {
         "icon": "🎓",
