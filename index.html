@@ -4,17 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Amir Hossein Madadi — Electrical Engineering (Power Engineering)</title>
-  <meta name="description" content="Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.">
+  <meta name="description" content="Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.">
   <meta name="author" content="Amir Hossein Madadi">
   <meta name="robots" content="index, follow">
   <meta property="og:title" content="Amir Hossein Madadi — Electrical Engineering (Power Engineering)">
-  <meta property="og:description" content="Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.">
+  <meta property="og:description" content="Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ah-madadi.ir/">
   <link rel="canonical" href="https://ah-madadi.ir/">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Amir Hossein Madadi — Electrical Engineering (Power Engineering)">
-  <meta name="twitter:description" content="Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.">
+  <meta name="twitter:description" content="Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.">
   <script type="application/ld+json" id="person-schema">
 {
   "@context": "https://schema.org",
@@ -59,7 +59,7 @@
       --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
       --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
     }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; color-scheme: dark; }
     body {
       font-family: var(--font-sans); font-feature-settings: "cv01", "ss03";
       background: var(--bg-deep); color: var(--text-secondary); line-height: 1.6; -webkit-font-smoothing: antialiased;
@@ -95,7 +95,7 @@
     .btn-ghost:hover { background: rgba(255,255,255,0.05); }
 
     /* SECTIONS */
-    section { padding: 80px 0; }
+    section { padding: 80px 0; scroll-margin-top: 56px; }
     .section-label { font-size: 12px; font-weight: 500; color: var(--accent-bright); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
     .section-title { font-size: 32px; font-weight: 400; color: var(--text-primary); line-height: 1.13; letter-spacing: -0.7px; margin-bottom: 16px; }
     .section-desc { font-size: 16px; color: var(--text-tertiary); max-width: 600px; margin-bottom: 48px; }
@@ -143,13 +143,15 @@
     .edu-card .edu-date { font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); margin-top: 4px; }
 
     /* CONTACT */
-    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
-    .contact-card { background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: 8px; padding: 20px; display: flex; align-items: center; gap: 14px; transition: background 0.15s, border-color 0.15s; min-width: 0; overflow: hidden; }
+    .contact-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+    .contact-card { grid-column: span 2; background: rgba(255,255,255,0.02); border: 1px solid var(--border); border-radius: 8px; padding: 20px; display: flex; align-items: center; gap: 14px; transition: background 0.15s, border-color 0.15s; min-width: 0; overflow: hidden; }
+    .contact-card:nth-child(4), .contact-card:nth-child(5) { grid-column: span 3; }
+    .contact-card > div { min-width: 0; }
     .contact-card:hover { background: rgba(255,255,255,0.04); border-color: rgba(255,255,255,0.12); }
     .contact-icon { width: 40px; height: 40px; border-radius: 8px; background: rgba(255,255,255,0.03); border: 1px solid var(--border-subtle); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
     .contact-icon svg { width: 18px; height: 18px; fill: var(--text-tertiary); }
     .contact-card .contact-label { font-size: 11px; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px; }
-    .contact-card .contact-value { font-size: 14px; font-weight: 500; color: var(--text-primary); margin-top: 2px; overflow-wrap: anywhere; word-break: break-all; }
+    .contact-card .contact-value { font-size: 14px; font-weight: 500; color: var(--text-primary); margin-top: 2px; overflow-wrap: break-word; }
 
     /* FOOTER */
     footer { border-top: 1px solid var(--border-subtle); padding: 32px 0; text-align: center; }
@@ -158,13 +160,21 @@
     .divider { height: 1px; background: var(--border-subtle); margin: 0; }
 
     /* RESPONSIVE */
+    @media (max-width: 960px) {
+      .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .contact-card { grid-column: span 1; }
+      .contact-card:first-child { grid-column: span 2; }
+      .contact-card:nth-child(4), .contact-card:nth-child(5) { grid-column: span 1; }
+    }
     @media (max-width: 768px) {
       .hero { padding: 64px 0 48px; }
       .hero h1 { letter-spacing: -0.8px; }
-      section { padding: 56px 0; }
+      section { padding: 56px 0; scroll-margin-top: 92px; }
       .nav-links { order: 3; width: 100%; justify-content: flex-start; gap: 18px; padding-top: 8px; border-top: 1px solid var(--border-subtle); }
       nav .container { height: auto; flex-wrap: wrap; padding: 10px 24px; row-gap: 8px; }
       .skills-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-grid { grid-template-columns: 1fr; }
+      .contact-card, .contact-card:first-child, .contact-card:nth-child(4), .contact-card:nth-child(5) { grid-column: auto; }
       .project-card { padding: 24px; }
       .project-header { flex-direction: column; align-items: flex-start; gap: 8px; }
       .project-card h3 { font-size: 17px; }
@@ -177,21 +187,6 @@
       .hero p { font-size: 16px; }
       .project-card { padding: 20px; }
       .project-tech span { font-size: 11px; padding: 2px 8px; }
-    }
-
-    /* ANIMATIONS */
-    @media (prefers-reduced-motion: no-preference) {
-      .hero, .skill-card, .project-card, .edu-card, .contact-card {
-        opacity: 0; transform: translateY(16px); animation: fadeUp 0.5s ease forwards;
-      }
-      .skill-card:nth-child(1) { animation-delay: 0.05s; }
-      .skill-card:nth-child(2) { animation-delay: 0.1s; }
-      .skill-card:nth-child(3) { animation-delay: 0.15s; }
-      .skill-card:nth-child(4) { animation-delay: 0.2s; }
-      .project-card:nth-child(1) { animation-delay: 0.05s; }
-      .project-card:nth-child(2) { animation-delay: 0.1s; }
-      .project-card:nth-child(3) { animation-delay: 0.15s; }
-      @keyframes fadeUp { to { opacity: 1; transform: translateY(0); } }
     }
   </style>
 </head>
@@ -212,7 +207,7 @@
     <div class="container">
       <div class="hero-badge"><span class="dot"></span> <span id="hero-badge">Electrical Engineering · Power</span></div>
       <h1 id="hero-name">Amir Hossein Madadi</h1>
-      <p id="hero-tagline">Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.</p>
+      <p id="hero-tagline">Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.</p>
       <div class="hero-buttons" id="hero-buttons">
 <a href="#projects" class="btn-primary">View Projects</a><a href="#contact" class="btn-ghost">Contact Me</a>      </div>
     </div>
@@ -271,7 +266,7 @@
   <section id="projects">
     <div class="container">
       <div class="section-label" id="projects-label">Work</div>
-      <h2 class="section-title" id="projects-title">All Projects</h2>
+      <h2 class="section-title" id="projects-title">Projects</h2>
       <p class="section-desc" id="projects-desc">Complete portfolio of engineering projects — from power grid analysis, high-voltage insulation, and electrical machines to control systems, digital hardware, and open-source tools.</p>
       <div id="projects-filter-container">
       <!-- START FILTERS -->
@@ -295,12 +290,12 @@
         <div class="project-card project-featured" data-category="Power &amp; Machines">
           <div class="project-header">
             <div style="display:flex; align-items:center; gap:12px;">
-              <h3>Power System Analysis — 400kV/230kV Transmission Network</h3>
+              <h3>Power System Analysis — 400 kV/230 kV Transmission Network</h3>
               <span class="project-badge">Featured</span>
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Modeled a 13-bus 400kV/230kV transmission network in PowerWorld Simulator and MATLAB, deriving distributed line parameters on Iranian 400kV (Martin triple-bundle) and 230kV (Cardinal twin-bundle) towers. Performed regional reactive/active power balancing, [0.95, 1.05] p.u. voltage regulation, and N-1 contingency blackout mitigation, alongside Newton-Raphson, Fast Decoupled, and Gauss-Seidel load-flow solvers in MATLAB Live Scripts.</p>
+          <p>Modeled a 13-bus 400 kV/230 kV transmission network in PowerWorld Simulator and MATLAB, deriving distributed line parameters on Iranian 400 kV (Martin triple-bundle) and 230 kV (Cardinal twin-bundle) towers. Performed regional reactive/active power balancing, [0.95, 1.05] p.u. voltage regulation, and N-1 contingency blackout mitigation, alongside Newton-Raphson, Fast Decoupled, and Gauss-Seidel load-flow solvers in MATLAB Live Scripts.</p>
           <div class="project-tech"><span>PowerWorld Simulator</span><span>MATLAB</span><span>Live Scripts</span><span>Transmission Line</span></div>
           
         </div>
@@ -312,7 +307,7 @@
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Designed a 7.5kW/1452rpm/380V 4-pole induction motor in Ansys Maxwell-RMxprt. Specified stator/rotor geometry, slot dimensions, winding configuration, and performed electromagnetic performance characterization including torque-speed and efficiency curves.</p>
+          <p>Designed a 7.5 kW / 1452 rpm / 380 V 4-pole induction motor in Ansys Maxwell-RMxprt. Specified stator/rotor geometry, slot dimensions, winding configuration, and performed electromagnetic performance characterization including torque-speed and efficiency curves.</p>
           <div class="project-tech"><span>Ansys Maxwell</span><span>RMxprt</span><span>Electromagnetic Design</span></div>
           
         </div>
@@ -324,7 +319,7 @@
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1500km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.</p>
+          <p>Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300 Ω overhead lines (1500 km / 400 km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.</p>
           <div class="project-tech"><span>COMSOL</span><span>FDM</span><span>Monte Carlo</span><span>LTspice</span></div>
           
         </div>
@@ -336,7 +331,7 @@
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Designed and built a high-frequency transformer using EE55 ferrite core for 20kHz–several MHz range. Performed parameter calculations, selected litz wire for skin-effect mitigation, and validated performance through practical testing. Combined analytical design in Excel with hands-on construction.</p>
+          <p>Designed and built a high-frequency transformer using EE55 ferrite core for 20 kHz–several MHz range. Performed parameter calculations, selected litz wire for skin-effect mitigation, and validated performance through practical testing. Combined analytical design in Excel with hands-on construction.</p>
           <div class="project-tech"><span>Ferrite Core EE55</span><span>Litz Wire</span><span>High Frequency</span><span>Excel</span></div>
           
         </div>
@@ -360,7 +355,7 @@
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Modeled and controlled a Continuous Stirred Tank Reactor (CSTR) with irreversible exothermic A→B reaction. Implemented 3 coupled differential equations (mass balance, reactor energy, jacket energy) with parameters F=100 L/min, V=100L. Designed control loops for temperature and conversion regulation in Simulink.</p>
+          <p>Modeled and controlled a Continuous Stirred Tank Reactor (CSTR) with irreversible exothermic A→B reaction. Implemented 3 coupled differential equations (mass balance, reactor energy, jacket energy) with parameters F = 100 L/min, V = 100 L. Designed control loops for temperature and conversion regulation in Simulink.</p>
           <div class="project-tech"><span>MATLAB</span><span>Simulink</span></div>
           
         </div>
@@ -444,8 +439,8 @@
             </div>
             <span class="project-status status-done">Completed</span>
           </div>
-          <p>Built multi-waveform oscillators (square via Op-Amp → triangular integrator → half-wave triangle). Designed 3-stage transistor amplifier (CC + CE + CB) with PSPICE simulation and theoretical comparison. Performed differential amplifier analysis with CMRR, AC sweep, and Early voltage effects.</p>
-          <div class="project-tech"><span>LTspice</span><span>PSPICE</span><span>Multisim</span><span>Op-Amp</span><span>BJT Amplifier</span></div>
+          <p>Built multi-waveform oscillators (square via Op-Amp → triangular integrator → half-wave triangle). Designed 3-stage transistor amplifier (CC + CE + CB) with PSpice simulation and theoretical comparison. Performed differential amplifier analysis with CMRR, AC sweep, and Early voltage effects.</p>
+          <div class="project-tech"><span>LTspice</span><span>PSpice</span><span>Multisim</span><span>Op-Amp</span><span>BJT Amplifier</span></div>
           
         </div>
         <div class="project-card" data-category="Control &amp; Circuits">
@@ -604,14 +599,14 @@
           <div class="contact-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></div>
           <div>
             <div class="contact-label">resume</div>
-            <div class="contact-value">Download CV (FA)</div>
+            <div class="contact-value">Download Resume (FA)</div>
           </div>
         </a>
         <a href="Resume_AmirHossein_Madadi_EN.pdf" class="contact-card" target="_blank" rel="noopener noreferrer">
           <div class="contact-icon"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg></div>
           <div>
             <div class="contact-label">resume</div>
-            <div class="contact-value">Download CV (EN)</div>
+            <div class="contact-value">Download Resume (EN)</div>
           </div>
         </a>
       </div>

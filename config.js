@@ -2,7 +2,7 @@ const CONFIG = {
   "seo": {
     "siteUrl": "https://ah-madadi.ir/",
     "title": "Amir Hossein Madadi — Electrical Engineering (Power Engineering)",
-    "description": "Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.",
+    "description": "Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.",
     "author": "Amir Hossein Madadi",
     "alternateNames": [
       "Amirhossein Madadi",
@@ -66,7 +66,7 @@ const CONFIG = {
   "hero": {
     "badge": "Electrical Engineering · Power",
     "name": "Amir Hossein Madadi",
-    "tagline": "Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.",
+    "tagline": "Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.",
     "buttons": [
       {
         "label": "View Projects",
@@ -154,7 +154,7 @@ const CONFIG = {
   },
   "projects": {
     "label": "Work",
-    "title": "All Projects",
+    "title": "Projects",
     "description": "Complete portfolio of engineering projects — from power grid analysis, high-voltage insulation, and electrical machines to control systems, digital hardware, and open-source tools.",
     "items": [
       {
@@ -173,8 +173,8 @@ const CONFIG = {
       },
       {
         "featured": true,
-        "title": "Power System Analysis — 400kV/230kV Transmission Network",
-        "desc": "Modeled a 13-bus 400kV/230kV transmission network in PowerWorld Simulator and MATLAB, deriving distributed line parameters on Iranian 400kV (Martin triple-bundle) and 230kV (Cardinal twin-bundle) towers. Performed regional reactive/active power balancing, [0.95, 1.05] p.u. voltage regulation, and N-1 contingency blackout mitigation, alongside Newton-Raphson, Fast Decoupled, and Gauss-Seidel load-flow solvers in MATLAB Live Scripts.",
+        "title": "Power System Analysis — 400 kV/230 kV Transmission Network",
+        "desc": "Modeled a 13-bus 400 kV/230 kV transmission network in PowerWorld Simulator and MATLAB, deriving distributed line parameters on Iranian 400 kV (Martin triple-bundle) and 230 kV (Cardinal twin-bundle) towers. Performed regional reactive/active power balancing, [0.95, 1.05] p.u. voltage regulation, and N-1 contingency blackout mitigation, alongside Newton-Raphson, Fast Decoupled, and Gauss-Seidel load-flow solvers in MATLAB Live Scripts.",
         "tech": [
           "PowerWorld Simulator",
           "MATLAB",
@@ -187,7 +187,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "Three-Phase Induction Motor Design — Ansys Maxwell-RMxprt",
-        "desc": "Designed a 7.5kW/1452rpm/380V 4-pole induction motor in Ansys Maxwell-RMxprt. Specified stator/rotor geometry, slot dimensions, winding configuration, and performed electromagnetic performance characterization including torque-speed and efficiency curves.",
+        "desc": "Designed a 7.5 kW / 1452 rpm / 380 V 4-pole induction motor in Ansys Maxwell-RMxprt. Specified stator/rotor geometry, slot dimensions, winding configuration, and performed electromagnetic performance characterization including torque-speed and efficiency curves.",
         "tech": [
           "Ansys Maxwell",
           "RMxprt",
@@ -199,7 +199,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "High-Voltage Insulation & Electric Field Simulation",
-        "desc": "Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300Ω overhead lines (1500km/400km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.",
+        "desc": "Analyzed 2D electric potential and field distribution in electrode/insulation geometries using FDM, Monte Carlo, and FEM. Studied traveling waves on 300 Ω overhead lines (1500 km / 400 km), damping behavior, and transient response. Combined MATLAB, COMSOL, and LTspice for multi-tool validation of insulation coordination.",
         "tech": [
           "COMSOL",
           "FDM",
@@ -212,7 +212,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "High-Frequency Transformer Design & Construction",
-        "desc": "Designed and built a high-frequency transformer using EE55 ferrite core for 20kHz–several MHz range. Performed parameter calculations, selected litz wire for skin-effect mitigation, and validated performance through practical testing. Combined analytical design in Excel with hands-on construction.",
+        "desc": "Designed and built a high-frequency transformer using EE55 ferrite core for 20 kHz–several MHz range. Performed parameter calculations, selected litz wire for skin-effect mitigation, and validated performance through practical testing. Combined analytical design in Excel with hands-on construction.",
         "tech": [
           "Ferrite Core EE55",
           "Litz Wire",
@@ -237,7 +237,7 @@ const CONFIG = {
       {
         "featured": true,
         "title": "CSTR Process Control — Nonlinear Industrial System",
-        "desc": "Modeled and controlled a Continuous Stirred Tank Reactor (CSTR) with irreversible exothermic A→B reaction. Implemented 3 coupled differential equations (mass balance, reactor energy, jacket energy) with parameters F=100 L/min, V=100L. Designed control loops for temperature and conversion regulation in Simulink.",
+        "desc": "Modeled and controlled a Continuous Stirred Tank Reactor (CSTR) with irreversible exothermic A→B reaction. Implemented 3 coupled differential equations (mass balance, reactor energy, jacket energy) with parameters F = 100 L/min, V = 100 L. Designed control loops for temperature and conversion regulation in Simulink.",
         "tech": [
           "MATLAB",
           "Simulink"
@@ -330,10 +330,10 @@ const CONFIG = {
       {
         "featured": false,
         "title": "Electronics Projects — Oscillators, Amplifiers & Multi-Stage Design",
-        "desc": "Built multi-waveform oscillators (square via Op-Amp → triangular integrator → half-wave triangle). Designed 3-stage transistor amplifier (CC + CE + CB) with PSPICE simulation and theoretical comparison. Performed differential amplifier analysis with CMRR, AC sweep, and Early voltage effects.",
+        "desc": "Built multi-waveform oscillators (square via Op-Amp → triangular integrator → half-wave triangle). Designed 3-stage transistor amplifier (CC + CE + CB) with PSpice simulation and theoretical comparison. Performed differential amplifier analysis with CMRR, AC sweep, and Early voltage effects.",
         "tech": [
           "LTspice",
-          "PSPICE",
+          "PSpice",
           "Multisim",
           "Op-Amp",
           "BJT Amplifier"
@@ -487,12 +487,12 @@ const CONFIG = {
       },
       {
         "type": "resume",
-        "value": "Download CV (FA)",
+        "value": "Download Resume (FA)",
         "href": "Resume_AmirHossein_Madadi.pdf"
       },
       {
         "type": "resume",
-        "value": "Download CV (EN)",
+        "value": "Download Resume (EN)",
         "href": "Resume_AmirHossein_Madadi_EN.pdf"
       }
     ]
