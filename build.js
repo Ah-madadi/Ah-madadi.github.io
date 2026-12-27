@@ -247,7 +247,8 @@ replaceTagContent('p', 'contact-desc', escape(C.contact.description));
 replaceDivContent('contact-grid', contactHTML);
 
 replaceTagContent('p', 'footer-text', escape(C.footer));
-replaceTagContent('p', 'footer-alt', escape(C.seo.alternateNames[0]));
+const faAltName = (C.seo.alternateNames || []).find(n => /[\u0600-\u06FF]/.test(n)) || C.seo.alternateNames[0];
+replaceTagContent('p', 'footer-alt', escape(faAltName));
 
 // ── Replace render() function (client-side hydration) ──
 const newRenderFunction = `    function esc(str) {

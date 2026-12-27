@@ -5,7 +5,9 @@ const CONFIG = {
     "description": "Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.",
     "author": "Amir Hossein Madadi",
     "alternateNames": [
+      "Amirhossein Madadi",
       "امیرحسین مددی",
+      "امیر حسین مددی",
       "Ah-madadi"
     ],
     "jobTitle": "Electrical Engineering Student (Power Engineering)",
@@ -282,7 +284,7 @@ const CONFIG = {
         ],
         "link": {
           "url": "https://github.com/Ah-madadi/TunnelScout",
-          "label": "GitHub Repository"
+          "label": "TunnelScout on GitHub"
         },
         "status": "done"
       },
