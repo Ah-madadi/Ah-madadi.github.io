@@ -1,6 +1,6 @@
 const CONFIG = {
   "nav": {
-    "logo": "Ah.madadi",
+    "logo": "Ah-madadi",
     "cta": "Get in touch",
     "ctaLink": "mailto:ah.madadi@zohomail.com",
     "links": [
@@ -427,7 +427,7 @@ const CONFIG = {
   "contact": {
     "label": "Connect",
     "title": "Let's talk",
-    "description": "Open to internships, research collaborations, and engineering roles in power systems, electrical machines, digital hardware, and engineering simulations.",
+    "description": "Open to internships, research collaborations, and engineering roles in power engineering, electrical machines, control systems, and engineering simulation.",
     "links": [
       {
         "type": "email",
