@@ -3,16 +3,48 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amir Hossein Madadi — Electrical Engineer</title>
-  <meta name="description" content="Electrical Engineering student at the University of Tehran designing power grids, electrical machines, RISC-V microprocessors, and control architectures — from transistor-level hardware to grid-scale systems.">
-  <meta property="og:title" content="Amir Hossein Madadi — Electrical Engineer">
-  <meta property="og:description" content="Electrical Engineering student at the University of Tehran designing power grids, electrical machines, RISC-V microprocessors, and control architectures — from transistor-level hardware to grid-scale systems.">
+  <title>Amir Hossein Madadi — Electrical Engineering (Power Engineering)</title>
+  <meta name="description" content="Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.">
+  <meta name="author" content="Amir Hossein Madadi">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Amir Hossein Madadi — Electrical Engineering (Power Engineering)">
+  <meta property="og:description" content="Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://ah-madadi.ir/">
   <link rel="canonical" href="https://ah-madadi.ir/">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Amir Hossein Madadi — Electrical Engineer">
-  <meta name="twitter:description" content="Electrical Engineering student at the University of Tehran designing power grids, electrical machines, RISC-V microprocessors, and control architectures — from transistor-level hardware to grid-scale systems.">
+  <meta name="twitter:title" content="Amir Hossein Madadi — Electrical Engineering (Power Engineering)">
+  <meta name="twitter:description" content="Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.">
+  <script type="application/ld+json" id="person-schema">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Amir Hossein Madadi",
+  "alternateName": [
+    "امیرحسین مددی",
+    "Ah-madadi"
+  ],
+  "url": "https://ah-madadi.ir/",
+  "email": "mailto:ah.madadi@zohomail.com",
+  "jobTitle": "Electrical Engineering Student (Power Engineering)",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Tehran"
+  },
+  "sameAs": [
+    "https://github.com/Ah-madadi",
+    "https://www.linkedin.com/in/Ah-madadi"
+  ],
+  "knowsAbout": [
+    "Electrical machines & transformers",
+    "Power grid analysis & operation",
+    "Motor control & dynamic simulation",
+    "High-Voltage Engineering",
+    "Digital System Design",
+    "RISC-V"
+  ]
+}
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%2308090a'/%3E%3Ctext x='50' y='67' font-size='58' text-anchor='middle' fill='%235e6ad2'%3EAH%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -122,6 +154,7 @@
     /* FOOTER */
     footer { border-top: 1px solid var(--border-subtle); padding: 32px 0; text-align: center; }
     footer p { font-size: 13px; color: var(--text-muted); }
+    footer .footer-alt { font-size: 12px; color: var(--text-muted); margin-top: 4px; opacity: 0.85; }
     .divider { height: 1px; background: var(--border-subtle); margin: 0; }
 
     /* RESPONSIVE */
@@ -589,6 +622,7 @@
   <footer>
     <div class="container">
       <p id="footer-text">Built with care · © 2026 Amir Hossein Madadi</p>
+      <p id="footer-alt" class="footer-alt" lang="fa" dir="rtl">امیرحسین مددی</p>
     </div>
   </footer>
 
@@ -614,7 +648,7 @@
       document.getElementById('hero-buttons').innerHTML = C.hero.buttons.map(b =>
         `<a href="${esc(b.href)}" class="btn-${esc(b.style)}">${esc(b.label)}</a>`
       ).join('');
-      document.title = C.hero.name + ' — Electrical Engineer';
+      document.title = C.seo.title;
       document.getElementById('skills-label').textContent = C.skills.label;
       document.getElementById('skills-title').textContent = C.skills.title;
       document.getElementById('skills-desc').textContent = C.skills.description;

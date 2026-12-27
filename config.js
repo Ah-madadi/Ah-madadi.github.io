@@ -1,4 +1,43 @@
 const CONFIG = {
+  "seo": {
+    "siteUrl": "https://ah-madadi.ir/",
+    "title": "Amir Hossein Madadi — Electrical Engineering (Power Engineering)",
+    "description": "Electrical Engineering student at the University of Tehran. I analyze and simulate power grids, electrical machines, high-voltage insulation, and control systems — alongside RTL/digital hardware and open-source engineering software.",
+    "author": "Amir Hossein Madadi",
+    "alternateNames": [
+      "امیرحسین مددی",
+      "Ah-madadi"
+    ],
+    "jobTitle": "Electrical Engineering Student (Power Engineering)",
+    "affiliation": "University of Tehran",
+    "email": "mailto:ah.madadi@zohomail.com",
+    "sameAs": [
+      "https://github.com/Ah-madadi",
+      "https://www.linkedin.com/in/Ah-madadi"
+    ],
+    "knowsAbout": [
+      "Electrical machines & transformers",
+      "Power grid analysis & operation",
+      "Motor control & dynamic simulation",
+      "High-Voltage Engineering",
+      "Digital System Design",
+      "RISC-V"
+    ],
+    "sitemapUrls": [
+      {
+        "loc": "https://ah-madadi.ir/",
+        "priority": "1.0"
+      },
+      {
+        "loc": "https://ah-madadi.ir/Resume_AmirHossein_Madadi_EN.pdf",
+        "priority": "0.6"
+      },
+      {
+        "loc": "https://ah-madadi.ir/Resume_AmirHossein_Madadi.pdf",
+        "priority": "0.6"
+      }
+    ]
+  },
   "nav": {
     "logo": "Ah-madadi",
     "cta": "Get in touch",

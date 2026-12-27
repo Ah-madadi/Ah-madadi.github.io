@@ -54,6 +54,19 @@ function replaceTitle(text) {
   index = index.replace(re, (_, open, _old, close) => open + text + close);
 }
 
+function replaceMetaContent(attrName, attrVal, content) {
+  const re = new RegExp(`(<meta\\b[^>]*\\b${attrName}="${attrVal}"[^>]*\\bcontent=")[^"]*(")`);
+  if (!re.test(index)) throw new Error(`<meta ${attrName}="${attrVal}"> not found`);
+  index = index.replace(re, (_, open, close) => open + content + close);
+}
+
+function replaceJsonLd(id, obj) {
+  const re = new RegExp(`(<script\\b[^>]*\\bid="${id}"[^>]*>)([\\s\\S]*?)(</script>)`);
+  if (!re.test(index)) throw new Error(`<script id="${id}"> not found`);
+  const safeJson = JSON.stringify(obj, null, 2).replace(/</g, '\\u003c');
+  index = index.replace(re, (_, open, _old, close) => open + '\n' + safeJson + '\n  ' + close);
+}
+
 // ── Category mapping (priority-based for correct grouping) ──
 function getCat(tags) {
   const tagsLower = tags.map(t => t.toLowerCase());
@@ -172,7 +185,33 @@ const heroButtonsHTML = C.hero.buttons.map(b =>
   `<a href="${escape(b.href)}" class="btn-${escape(b.style)}">${escape(b.label)}</a>`
 ).join('');
 
-replaceTitle(`${escape(C.hero.name)} — Electrical Engineer`);
+if (!C.seo || !C.seo.siteUrl || !C.seo.title || !C.seo.description) {
+  throw new Error('CONFIG.seo is missing required fields');
+}
+replaceTitle(escape(C.seo.title));
+replaceMetaContent('name', 'description', escape(C.seo.description));
+replaceMetaContent('name', 'author', escape(C.seo.author));
+replaceMetaContent('property', 'og:title', escape(C.seo.title));
+replaceMetaContent('property', 'og:description', escape(C.seo.description));
+replaceMetaContent('name', 'twitter:title', escape(C.seo.title));
+replaceMetaContent('name', 'twitter:description', escape(C.seo.description));
+
+const personSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: C.seo.author,
+  alternateName: C.seo.alternateNames,
+  url: C.seo.siteUrl,
+  email: C.seo.email,
+  jobTitle: C.seo.jobTitle,
+  affiliation: {
+    '@type': 'CollegeOrUniversity',
+    name: C.seo.affiliation,
+  },
+  sameAs: C.seo.sameAs,
+  knowsAbout: C.seo.knowsAbout,
+};
+replaceJsonLd('person-schema', personSchema);
 replaceTagContent('span', 'nav-logo', escape(C.nav.logo));
 replaceDivContent('nav-links', navLinksHTML);
 replaceTagContent('a', 'nav-cta', escape(C.nav.cta));
@@ -208,6 +247,7 @@ replaceTagContent('p', 'contact-desc', escape(C.contact.description));
 replaceDivContent('contact-grid', contactHTML);
 
 replaceTagContent('p', 'footer-text', escape(C.footer));
+replaceTagContent('p', 'footer-alt', escape(C.seo.alternateNames[0]));
 
 // ── Replace render() function (client-side hydration) ──
 const newRenderFunction = `    function esc(str) {
@@ -229,7 +269,7 @@ const newRenderFunction = `    function esc(str) {
       document.getElementById('hero-buttons').innerHTML = C.hero.buttons.map(b =>
         \`<a href="\${esc(b.href)}" class="btn-\${esc(b.style)}">\${esc(b.label)}</a>\`
       ).join('');
-      document.title = C.hero.name + ' — Electrical Engineer';
+      document.title = C.seo.title;
       document.getElementById('skills-label').textContent = C.skills.label;
       document.getElementById('skills-title').textContent = C.skills.title;
       document.getElementById('skills-desc').textContent = C.skills.description;
@@ -256,4 +296,22 @@ const prefix = index.substring(0, renderStartIdx).replace(/[ \t]+$/, '');
 index = prefix + newRenderFunction + '\n\n    ' + index.substring(renderEndIdx);
 
 fs.writeFileSync('index.html', index, 'utf8');
-console.log('Build successful: index.html updated');
+
+// ── Static SEO files (no timestamps -> idempotent) ──
+const sitemapEntries = (C.seo.sitemapUrls || []).map(u =>
+  `  <url>\n    <loc>${escape(u.loc)}</loc>\n    <priority>${escape(u.priority)}</priority>\n  </url>`
+).join('\n');
+const sitemapXml =
+  `<?xml version="1.0" encoding="UTF-8"?>\n` +
+  `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  `${sitemapEntries}\n` +
+  `</urlset>\n`;
+fs.writeFileSync('sitemap.xml', sitemapXml, 'utf8');
+
+const robotsTxt =
+  `User-agent: *\n` +
+  `Allow: /\n\n` +
+  `Sitemap: ${C.seo.siteUrl}sitemap.xml\n`;
+fs.writeFileSync('robots.txt', robotsTxt, 'utf8');
+
+console.log('Build successful: index.html, sitemap.xml, and robots.txt updated');
