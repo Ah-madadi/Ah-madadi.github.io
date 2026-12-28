@@ -1,15 +1,32 @@
 const CONFIG = {
   "seo": {
     "siteUrl": "https://ah-madadi.ir/",
-    "title": "Amir Hossein Madadi — Electrical Engineering (Power Engineering)",
-    "description": "Power engineering student at the University of Tehran working on grids, electrical machines, and control. I also build digital hardware and open-source tools.",
+    "siteName": "Amir Hossein Madadi",
+    "title": "Amir Hossein Madadi | Power & Electrical Engineering",
+    "description": "Electrical & power engineering student at the University of Tehran working on power grids, electrical machines, control, and digital hardware.",
     "author": "Amir Hossein Madadi",
+    "siteAlternateNames": [
+      "Ah-madadi",
+      "Ah-madadi.ir",
+      "امیرحسین مددی"
+    ],
     "alternateNames": [
       "Amirhossein Madadi",
       "امیرحسین مددی",
       "امیر حسین مددی",
       "Ah-madadi"
     ],
+    "image": {
+      "url": "https://ah-madadi.ir/amir-hossein-madadi.jpg",
+      "width": 384,
+      "height": 384
+    },
+    "ogImage": {
+      "url": "https://ah-madadi.ir/og-image.png",
+      "width": 1200,
+      "height": 630,
+      "alt": "Amir Hossein Madadi — Power & Electrical Engineering, University of Tehran"
+    },
     "jobTitle": "Electrical Engineering Student (Power Engineering)",
     "affiliation": "University of Tehran",
     "email": "mailto:ah.madadi@zohomail.com",

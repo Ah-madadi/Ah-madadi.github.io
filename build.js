@@ -191,27 +191,72 @@ if (!C.seo || !C.seo.siteUrl || !C.seo.title || !C.seo.description) {
 replaceTitle(escape(C.seo.title));
 replaceMetaContent('name', 'description', escape(C.seo.description));
 replaceMetaContent('name', 'author', escape(C.seo.author));
+replaceMetaContent('property', 'og:site_name', escape(C.seo.siteName || C.seo.author));
 replaceMetaContent('property', 'og:title', escape(C.seo.title));
 replaceMetaContent('property', 'og:description', escape(C.seo.description));
 replaceMetaContent('name', 'twitter:title', escape(C.seo.title));
 replaceMetaContent('name', 'twitter:description', escape(C.seo.description));
+if (C.seo.ogImage && C.seo.ogImage.url) {
+  replaceMetaContent('property', 'og:image', escape(C.seo.ogImage.url));
+  replaceMetaContent('property', 'og:image:width', String(C.seo.ogImage.width));
+  replaceMetaContent('property', 'og:image:height', String(C.seo.ogImage.height));
+  replaceMetaContent('property', 'og:image:alt', escape(C.seo.ogImage.alt));
+  replaceMetaContent('name', 'twitter:image', escape(C.seo.ogImage.url));
+  replaceMetaContent('name', 'twitter:image:alt', escape(C.seo.ogImage.alt));
+}
 
-const personSchema = {
+const siteId = `${C.seo.siteUrl}#website`;
+const profilePageId = `${C.seo.siteUrl}#profilepage`;
+const personId = `${C.seo.siteUrl}#person`;
+const personImage = C.seo.image
+  ? {
+      '@type': 'ImageObject',
+      url: C.seo.image.url,
+      width: C.seo.image.width,
+      height: C.seo.image.height,
+    }
+  : undefined;
+
+const schemaGraph = {
   '@context': 'https://schema.org',
-  '@type': 'Person',
-  name: C.seo.author,
-  alternateName: C.seo.alternateNames,
-  url: C.seo.siteUrl,
-  email: C.seo.email,
-  jobTitle: C.seo.jobTitle,
-  affiliation: {
-    '@type': 'CollegeOrUniversity',
-    name: C.seo.affiliation,
-  },
-  sameAs: C.seo.sameAs,
-  knowsAbout: C.seo.knowsAbout,
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': siteId,
+      url: C.seo.siteUrl,
+      name: C.seo.siteName || C.seo.author,
+      alternateName: C.seo.siteAlternateNames || ['Ah-madadi', 'Ah-madadi.ir'],
+      inLanguage: 'en',
+      publisher: { '@id': personId },
+    },
+    {
+      '@type': 'ProfilePage',
+      '@id': profilePageId,
+      url: C.seo.siteUrl,
+      name: C.seo.title,
+      isPartOf: { '@id': siteId },
+      mainEntity: { '@id': personId },
+      ...(personImage ? { primaryImageOfPage: personImage } : {}),
+    },
+    {
+      '@type': 'Person',
+      '@id': personId,
+      name: C.seo.author,
+      alternateName: C.seo.alternateNames,
+      url: C.seo.siteUrl,
+      ...(personImage ? { image: personImage } : {}),
+      email: C.seo.email,
+      jobTitle: C.seo.jobTitle,
+      affiliation: {
+        '@type': 'CollegeOrUniversity',
+        name: C.seo.affiliation,
+      },
+      sameAs: C.seo.sameAs,
+      knowsAbout: C.seo.knowsAbout,
+    },
+  ],
 };
-replaceJsonLd('person-schema', personSchema);
+replaceJsonLd('person-schema', schemaGraph);
 replaceTagContent('span', 'nav-logo', escape(C.nav.logo));
 replaceDivContent('nav-links', navLinksHTML);
 replaceTagContent('a', 'nav-cta', escape(C.nav.cta));
